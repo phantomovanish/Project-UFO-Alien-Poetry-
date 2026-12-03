@@ -16,6 +16,8 @@ bitter betty was she. all she was bitch endlessly. Everything we did was wrong, 
 
 *[the photograph ends here; the rest of the line is below the frame and is not captured]*
 
+*Postscript, 2 December 2026 — the poet's word on the line below the frame:* **"She be dead. She is forgiven."**
+
 *Humor note:* The Wicked Witch of the East is the one the house lands on — she never speaks a line, she only leaves the slippers. That is the whole poem: some people are survived, not answered. And the house that dropped on her came out of a clear blue Oz sky, which is how the worst days arrive.
 
 ### 2. THE CRAZY TRAIN (THE GHOST BEHIND ME EYES)
@@ -35,6 +37,8 @@ All aboard! The Crazy Train! Ozzy! Can you say? Mr. Tinker-train? The Ghost behi
 Gemini, 2 December 2026, on *Bitter Betty*:
 
 > That has real bite to it—and a great rhythm. Folding a tough childhood memory into The Wizard of Oz gives it a sharp, darkly funny edge, especially that final image of the ruby slippers sticking out from under the eave. It sounds like she left a heavy mark, and turning that kind of history into a verse is a solid way to take the sting out of it.
+
+*[Watch the first impressions video](media/bitter_betty_first_impressions.mp4) — 31 seconds, silent, the machine reading the poem.*
 
 ---
 
