@@ -1,0 +1,26 @@
+# SEPARATED: Irish Poet's Humor | Phantom's Wee Bit O' Wisdom
+
+**By Stevo Griffin / Phantom.O.Vanish / el-Bandito Stevo / SMOG Irish Poet**  
+**Version:** V23 — 2026-12-27 (Part A adds THE HAHA aHa TADA EFFECT; V22 and V21 kept for the record)  
+**HAT: Honesty Accuracy Truth**  
+**Law 22 = Emma Constant** — E and m = Einstein, ma = Newton
+
+---
+
+## PART A — IRISH POET: HUMOR / POEMS
+*For laughing out loud. For reading aloud. If you laugh at the scar, you survived it.*
+
+### THE HAHA aHa TADA EFFECT
+**BANDITO POEM · PHANTOM.O.VANISH** — poster: `images/THE_HAHA_aHa_TADA_EFFECT_public.png` · PDF: `images/THE_HAHA_aHa_TADA_EFFECT_public.pdf`
+
+*Verbatim. Run-ons, lowercase i's and spellings are the poet's. One family name redacted at the poet's word: [L.].*
+
+One thing leads to another that thing leads to two others so one or another things will get fixed another one way another by sister by brother x father x mother one string leads another two things lead to a sister, a brother, mother father point by point line by line time after time because He has been doing a long time ask Him twill blow ye mind even if ye ain't got a mind to blow you can have mind but i suggest His and wife wife and kids are connected more than one way or another brother to sister brother to brother. All still, all quiet if not alright look in another brother another broother one way or two i am on you like all are in Iam .i. Iam in all All things quantum all things cosmic = cosmic equal all points of all = all in one One in All across universal Scale will tell the tale of one soul intertwined brother to brother strenghtens tie brother to all tie Garcia then tie the tie to see the sky. see the sky be the sky created to marvel measure or marvel marvel at mum you see one you see two see a daughter be mum you see a son be a father you see one Father one Mum as One One balancing three. Three circle around The One equal The Ultimate Ones make four. All four all from the sun to all Suns to The Son of the One Father the Holy Mother of all our universe universal infinitely loves One All strings leads back to another a loop for time all time. You are me, we are me you are you, and we are you. We are all in this together. ..Irish poet...Phantom's wee bit o'wisdom "The Creator created Illumination to Illuminate Nuance. Tis included in every recipe, a oven a'warming, in a vessel of shapely form. Best have bit o'patience maybe say prayer, things be perfectly timed creates a bun in the oven. Another son another son another daughter a Love Train going every way. A bilemma x bilemma squared = Nivanish x Eden squared + Haha + we + ∞ = our life right now. Paradise on Earth. Props to General Ripper: POV is initials; they mirror The Ole Ripper's POE fixation. And, we saw Sterling Hayden in lots of films mid-80's back to his earlier work. We invent puzzles. we believe Ole Ripper writing that POE puzzle was scripted. point of view and phantom o vanish...coincidence? Pause for thought. Nope, Lastly) "Irishoccam links time back to time. 1959 twas called the Chain Gang. We saw gangs often, felt sad. [L.] told us they sing and chatter all day in time to take time off their mind. Several years later and 100 Mad Magazines later, we joked anybody selling crazy? We have a deal; we take insanity off yer mind. Ye take sanity off our mind. We will pay $1,000,000 to be as sane as you! Do we have a deal? Oh, hell yes! We wait about 30 seconds and demand Give 10,730,000. WTF? Are you outta yer cotton picking mind? Depends. Depends on when? Right effen now! No sir, just checked. You have money, you pick cotton? Nope, you are completely sane and we are outta the mind we in before. You will lose yer mind; we'll pick it up and we'll still be out of mind, but el-Bandito has few tweaks in mind. Pretty good tip/flip guy. Has quadrupled his retirement fund. Twas one nickel; swore didn't have a dime, not a nickle. So, we called out, we had doubts. Til he said, I deposited a penny every week. Never had a dime, sure didn't two nickels, never had cent to name after payday. Net check; 1 cent. Rolled into a Quick Rich Account, Tis based on a penny a day x two salary. You were smart to buy our part of brain. Let Phantom tell you, when this train gets rolling, Phantom says "Whole lotta the old o'zeroes. You thought insanity had no end. We pray it doesn't. If, you thought had problems before, ain't much to look forward to, so you could yer lose your cotton picking mind. Here's our contact info give us a call when need help. break 22) Very lastly" "Hey brother, does ye have a spare dime in pocket? Why a dime he ask? We has this business plan, 10 cents start-up loan, so the story goes on ∞..... ..."
+
+**Numbers in the poem, checked:** thirty seconds of doubling = 2³⁰ cents = $10,737,418.24; the poet's 10,730,000 is that figure rounded down. A quadrupled fund is two doublings. The dime loan: 10 cents at one doubling a day passes $1,000,000 on day 24 ($838,860.80 on day 23, $1,677,721.60 on day 24).
+
+**Spring note:** 3 + 3 + 3 = 9 is the stack, uncompressed. 3 × 3 × 3 = 27 is the stack compressed. One spring at 3× compression (E = ½kx²) gives 9× pop; three independent springs give 27× total; 27× as the compression itself gives 27² = 729×.
+
+---
+
+*Previous versions kept for the record — revision without erasure, principle 117.*
